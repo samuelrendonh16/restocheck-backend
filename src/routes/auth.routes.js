@@ -20,13 +20,6 @@ router.get('/users', authController.listUsers);
 router.get('/users/:id', authController.getUserById);
 
 /**
- * POST /api/auth/login
- * Login de prueba (sin contraseña)
- * Body: { "nombreUsuario": "superadmin" }
- */
-router.post('/login', authController.loginTest);
-
-/**
  * POST /api/auth/login-real
  * Login real con validación de contraseña
  * Body: { "nombreUsuario": "superadmin", "password": "Admin123!" }
