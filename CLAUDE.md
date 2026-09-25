@@ -64,7 +64,7 @@ src/
 Rutas bajo `/api`: `/auth`, `/tareas`, `/panel`, `/sedes`, `/usuarios`, `/roles`, `/plantillas-config`, `/reportes`.
 `/auth` expone: `GET /users`, `GET /users/:id` (con `autenticar`), `POST /login-real` (público, devuelve `token`).
 Públicas: `/api/health`, `/api/`, `/api/auth/login-real`. Todo lo demás pasa por `autenticar` (montado en `routes/index.js`).
-Contrato con el frontend: `S:estocheck\CONTRATO-API.md` (fuera del repo, compartido con el agente frontend).
+Contrato con el frontend: `../CONTRATO-API.md` (carpeta S:/restocheck) (fuera del repo, compartido con el agente frontend).
 
 ---
 
