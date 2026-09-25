@@ -4,6 +4,7 @@
  */
 
 const userModel = require('../models/user.model');
+const { firmarToken, EXPIRES_IN } = require('../config/jwt');
 
 /**
  * Listar todos los usuarios
@@ -162,6 +163,8 @@ async function loginReal(req, res, next) {
             success: true,
             message: 'Login exitoso',
             data: {
+                token: firmarToken(user),
+                expiraEn: EXPIRES_IN,
                 usuario: {
                     id: user.UsuarioID,
                     nombreCompleto: user.NombreCompleto,

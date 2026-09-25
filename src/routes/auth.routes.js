@@ -6,18 +6,19 @@
 const express = require('express');
 const router = express.Router();
 const authController = require('../controllers/auth.controller');
+const { autenticar } = require('../middlewares/auth.middleware');
 
 /**
  * GET /api/auth/users
  * Listar todos los usuarios activos
  */
-router.get('/users', authController.listUsers);
+router.get('/users', autenticar, authController.listUsers);
 
 /**
  * GET /api/auth/users/:id
  * Obtener un usuario por ID
  */
-router.get('/users/:id', authController.getUserById);
+router.get('/users/:id', autenticar, authController.getUserById);
 
 /**
  * POST /api/auth/login-real

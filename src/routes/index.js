@@ -4,6 +4,7 @@
 
 const express = require('express');
 const router = express.Router();
+const { autenticar } = require('../middlewares/auth.middleware');
 
 // Importar rutas de módulos
 const authRoutes = require('./auth.routes');
@@ -45,7 +46,12 @@ router.get('/', (req, res) => {
 // MONTAR RUTAS DE MÓDULOS
 // ============================================
 
+// /auth primero: login-real es público (las rutas /users aplican autenticar dentro)
 router.use('/auth', authRoutes);
+
+// Todo lo que sigue requiere autenticación
+router.use(autenticar);
+
 router.use('/tareas', tareasRoutes);
 router.use('/panel', panelRoutes);
 router.use('/sedes', sedeRoutes);

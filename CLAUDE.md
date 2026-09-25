@@ -19,9 +19,9 @@ Este repositorio es **solo el backend** (API REST). El frontend (Angular) vive e
 - **Framework:** Express 5
 - **Base de datos:** PostgreSQL — driver `pg`, sin ORM, queries a mano
 - **Hosting:** Railway (backend + PostgreSQL en el mismo proyecto)
-- **Auth:** propia, usuario/contraseña con hash SHA-256 + salt en la BD. **No usa JWT** (ver Deuda técnica).
+- **Auth:** usuario/contraseña con hash SHA-256 + salt en la BD. Login emite **JWT** (`jsonwebtoken`); middleware `autenticar` en `src/middlewares/auth.middleware.js`. En transición: ver Deuda técnica #1.
 
-Dependencias: `express`, `pg`, `cors`, `dotenv`. Dev: `nodemon`.
+Dependencias: `express`, `pg`, `cors`, `dotenv`, `jsonwebtoken`. Dev: `nodemon`.
 (AWS S3 para evidencia fotográfica es solo una **idea**: no hay SDK instalado ni código. Ver Deuda técnica.)
 
 ---
@@ -50,17 +50,21 @@ src/
   app.js                    # Express, CORS, montaje de rutas, middlewares de error
   config/
     database.js             # Pool de pg; exporta connectDB, getPool, closeDB (ya NO exporta sql)
+    jwt.js                  # firmarToken(user), verificarToken(token), EXPIRES_IN
   routes/                   # define endpoints; index.js monta todo bajo /api (+ /health)
   controllers/              # lógica de cada endpoint
   models/                   # acceso a datos (queries pg)
   middlewares/
     errorHandler.js         # errorHandler + notFoundHandler
+    auth.middleware.js      # autenticar: valida Bearer token -> req.usuario {id, rolId, empresaId, accesoGlobal}
     permisos.middleware.js  # requierePermiso(codigo) + rolTienePermiso — SIN USO en ninguna ruta;
                             # duplica rolTienePermiso de rol.model.js (el que sí se usa)
 ```
 
 Rutas bajo `/api`: `/auth`, `/tareas`, `/panel`, `/sedes`, `/usuarios`, `/roles`, `/plantillas-config`, `/reportes`.
-`/auth` expone: `GET /users`, `GET /users/:id`, `POST /login` (loginTest), `POST /login-real`.
+`/auth` expone: `GET /users`, `GET /users/:id` (con `autenticar`), `POST /login-real` (público, devuelve `token`).
+Públicas: `/api/health`, `/api/`, `/api/auth/login-real`. Todo lo demás pasa por `autenticar` (montado en `routes/index.js`).
+Contrato con el frontend: `S:estocheck\CONTRATO-API.md` (fuera del repo, compartido con el agente frontend).
 
 ---
 
@@ -146,6 +150,9 @@ NODE_ENV=development
 DATABASE_URL=postgresql://...   # local: URL PÚBLICA (proxy.rlwy.net)
                                 # Railway: ${{Postgres.DATABASE_PUBLIC_URL}}
 CORS_ORIGIN=http://localhost:4200   # prod: URL de Vercel
+JWT_SECRET=<aleatorio, 48+ bytes>  # distinto en local y en Railway; nunca en git
+JWT_EXPIRES_IN=8h
+JWT_OBLIGATORIO=false               # true = sin token -> 401 (Fase B)
 ```
 (Si algún día se implementa S3 se agregarán variables `AWS_*`; hoy no existen.)
 
@@ -155,8 +162,8 @@ CORS_ORIGIN=http://localhost:4200   # prod: URL de Vercel
 
 ## Deuda técnica y decisiones
 
-1. **Seguridad no es real (falta JWT).** `usuarioId` y `rolId` viajan en el body; el backend confía en ellos. La validación de permisos (quién ejecuta auditorías/checklists) es un **parche**: en `iniciarEjecucion` el backend deduce el tipo de plantilla (`getTipoPlantilla`) y valida `rolTienePermiso(rolId, 'EJECUTAR_AUDITORIA' | 'EJECUTAR_CHECKLIST')` contra la BD. Un cliente malicioso podría enviar otro `rolId`. **Antes de producción seria: implementar JWT** (login emite token firmado → cada request lo lleva → middleware lo valida → id/rol salen del token, no del body).
-2. **`loginTest`** (`POST /api/auth/login`, sin contraseña, de desarrollo) sigue activo. Eliminar antes de producción. El real es `POST /api/auth/login-real`.
+1. **JWT en transición.** Fase A (hecha): login emite token, `autenticar` lo valida si viene; sin token deja pasar si `JWT_OBLIGATORIO != 'true'`. Pendiente: (a) frontend envía el token en todas las peticiones; (b) activar `JWT_OBLIGATORIO=true` en Railway; (c) controladores toman `usuarioId`/`rolId` de `req.usuario` y no del body (hoy `iniciarEjecucion` todavía confía en `rolId` del body + `rolTienePermiso`); (d) validar acceso a sede (`sedeId` de la URL vs sedes del usuario).
+2. ~~`loginTest`~~ eliminado.
 3. **Evidencia fotográfica: NO implementada.** La idea es usar AWS S3 (el backend sube la foto y guarda la URL en `Evidencia.RutaArchivo`), pero no existe nada todavía: ni cuenta/bucket configurados en el código, ni SDK, ni `s3.js`, ni endpoint. El botón "Subir Evidencia" del frontend es decorativo.
 4. **`getUserById` sin migrar** a pg (ver sección Modelos).
 5. **`permisos.middleware.js` sin uso:** decidir si se usa en las rutas o se elimina (duplica `rolTienePermiso`).
