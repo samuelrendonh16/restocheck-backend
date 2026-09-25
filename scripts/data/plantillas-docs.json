@@ -1,0 +1,1763 @@
+[
+ {
+  "codigo": "CHK-APE-A",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "A. Salón y ambientación",
+  "descripcion": "Checklist Maestro de Apertura · 45 puntos",
+  "items": [
+   {
+    "titulo": "1.1 Superficie limpia (sin grasa, manchas ni residuos)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.2 Bordes y patas de la mesa limpios",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.3 Mesas alineadas según distribución corporativa",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.4 Habladores limpios, rectos y en posición correcta",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.5 Servilleteros llenos al 90%",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.6 Mesa seca (sin humedad por trapeo)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.7 Sin restos de comida del turno anterior",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.8 Sin marcas de copas, vasos o platos",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.9 Sin papelitos o residuos debajo – chicles – clavos/puntillas sobresalen",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.10 Puntos de limpieza y desinfección (desinfectante – trapo – canastilla) (salon)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "2.1 Todas las sillas están alineadas con la mesa",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.2 Asientos limpios (sin polvo, grasa o manchas)",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.3 Patas limpias",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.4 Respaldos limpios",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.5 Sillas de bebé limpias",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.6 Sillas de bebé con cinturones funcionales",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.7 Sillas sin con tornillos flojos / puntillas que sobresalen",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.8 Forro de silla en adecuadas condiciones de limpieza y calidad",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "3.1 Playlist ADR según franja horaria",
+    "descripcion": "3. Ambientación — Mañanas (plancha) hasta 12 pm / Tardes (variada) desde 12 pm. Diciembre: playlist decembrina"
+   },
+   {
+    "titulo": "3.2 Carteleras o elementos de marca visibles",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.3 Volumen nivel estándar (Decibeles autorizados) validar app celular",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.4 Pantallas encendidas",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.5 Televisores con publicidad / partidos",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.6 Aire acondicionado o ventiladores operativos",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.7 Iluminación completa (sin bombillos fundidos)",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.8 Ausencia de olores extraños (humedad, olores de mascotas, cigarrillo)",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.9 Decoración intacta (cuadros derechos, ausencia de polvo, en excelente estado)",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "4.1 Barrido completo",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.2 Trapeado completo",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.3 Sin manchas visibles ni chicles",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.4 Sin residuos debajo de mesas",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.5 Sin agua estancada",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.6 Sin grasa (zona de cocina/salón)",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.7 Escaleras y pasa manos limpios",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.8 Pasillos despejados",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.9 Ventanas limpias",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.10 Pisos secos al momento de abrir",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "5.1 Barrido y trapeado",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.2 Condiciones de operación verificadas ( resortes, amarras, foamy)",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.3 Exteriores limpios",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.4 Rejillas/barandas limpias",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.5 Juegos infantiles sin mugre ni grasa",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.6 Resbaladeros/trampolines sin polvo",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.7 Basuras retiradas",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.8 Señalética correcta",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-B",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "B. Baños",
+  "descripcion": "Checklist Maestro de Apertura · 20 puntos",
+  "items": [
+   {
+    "titulo": "6.1 Inodoros limpios (interior y asiento)",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.2 Lavamanos limpio",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.3 Espejos sin manchas",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.4 Sin mal olor",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.5 Papel no tirado en el piso",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.6 Basurero vacío",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.7 Paredes limpias",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.8 Puertas sin grasa ni manchas",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.9 Manijas limpias",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.10 Piso seco",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "7.1 Papel higiénico lleno",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "7.2 Jabón de manos lleno",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "7.3 Toallas o secador funcional",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "7.4 Ambientador cargado",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "7.5 Toallas de limpieza retiradas",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "7.6 Papelera con bolsa negra",
+    "descripcion": "7. Dotación Completa"
+   },
+   {
+    "titulo": "8.1 Luz funcional",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.2 Señalización visible",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.3 Tapas de WC funcionales",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.4 No hay fugas de agua",
+    "descripcion": "8. Seguridad e Higiene"
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-C",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "C. Cocina",
+  "descripcion": "Checklist Maestro de Apertura · 42 puntos",
+  "items": [
+   {
+    "titulo": "9.1 Carnes previamente descongeladas correctamente",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.2 Papas porcionadas listas para freír (no húmedas, no pegadas)",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.3 Verduras listas, lavadas, desinfectadas y cortadas",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.4 Salsas completas, tapadas y rotuladas",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.5 Salsas a temperatura adecuada (refrigeración, cocción y ambiente) incluir temperaturas",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.6 Recipientes limpios y desinfectados",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.7 Recipientes tapados y en buen estado",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.8 Todo rotulado con fecha, lote y responsable",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.9 Corredores libres, sin obstaculos",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.10 Insumos almacenados en ambiente de temperatura adecuada",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.11 Insumos críticos disponibles: carbón (pintada), aceite, gas, agua, MP",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.12 Tablas de colores listas",
+    "descripcion": "9. Mise en Place – Preparación Real — Carnes: roja · Verdura: verde · Arepas y quesos: amarilla · Producción: blanca"
+   },
+   {
+    "titulo": "9.13 Cuchillos limpios, desinfectados y afilados aplicando linea de colores",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "9.14 Limpieza y desinfección rápida aplicada antes de abrir Utensilios, Mesones, Ambientes",
+    "descripcion": "9. Mise en Place – Preparación Real"
+   },
+   {
+    "titulo": "10.1 Plancha encendida en temperatura estándar",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.2 Plancha limpia",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.3 Utensilios limpios y desinfectados",
+    "descripcion": "10. Equipos Calientes Funcionando — Pinzas, espátulas, tablas, cuchillos, porcionadores, cucharones, azafates, bandejas de parrilla"
+   },
+   {
+    "titulo": "10.4 Depósito de grasa vacío (parrilla, plancha, campanas)",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.5 Parrilla encendida en temperatura estándar",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.6 Parrilla sin restos de carbón viejo (pintada)",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.7 Freidora encendida en temperatura estándar",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.8 Aceite claro",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.9 Termómetro a la vista",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.10 Microondas limpio",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.11 Baño Maria encendido en temperatura estándar",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "10.12 Bandejas de calor funcionales (azafates)",
+    "descripcion": "10. Equipos Calientes Funcionando"
+   },
+   {
+    "titulo": "11.1 Neveras cerradas",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.2 Temperatura neveras entre 0°C y 4°C - Congeladores –18°C",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.3 Todos los recipientes tapados y rotulados",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.4 Formato de verificación de temperaturas diligenciado",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.5 Interior de congeladores sin escarcha abundante",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.6 Orden interno correcto según mapa de almacenamiento",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.7 Sin derrames (agua sangre, jugos, salsas)",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "11.8 Bandeja escurridora vacía",
+    "descripcion": "11. Equipos Fríos"
+   },
+   {
+    "titulo": "12.1 Sin enfermedades infectocontagiosas (ejemplo gripe, dermatitis, heridas)",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.2 Uniforme completo, limpio y con franja adecuada al día",
+    "descripcion": "12. BPM completos — Camisa, pantalón, zapato, delantal, gorro"
+   },
+   {
+    "titulo": "12.3 Manos lavadas y desinfectadas (validar paso por filtro sanitario)",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.4 Uñas cortas y sin esmalte, sin joyas, sin barba, sin lociones, sin cabellos expuestos",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.5 Trapos rotulados (Amarillo- cocina, Verde- bar, azul- salón, Rojo- baños)",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.6 Trapos limpios , sin olores y sin mugre visible, desinfectados",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.7 No porta celular en zonas de producción",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.8 Revisar ausencias de personal y reporte de llegadas",
+    "descripcion": "12. BPM completos"
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-D",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "D. Bar",
+  "descripcion": "Checklist Maestro de Apertura · 17 puntos",
+  "items": [
+   {
+    "titulo": "13.1 Superficie limpia y desinfectada",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.2 Jarras limpias y desinfectadas",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.3 Tablas en inmersión desinfectante",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.4 Cuchillos limpios y desinfectados",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.5 Zumos en proceso de producción (naranja y mandarina)",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.6 Recipientes, jugueras, vasos y pocillos, porcionadores y cuchillos limpios",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.7 Agua potable disponible",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "13.8 Estantería de licores surtida",
+    "descripcion": "13. Barra Limpia"
+   },
+   {
+    "titulo": "14.1 Hielera con hielo limpio",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "14.2 Neveras surtidas (gaseosas, pulpas)",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "14.3 Granizadora limpia y completa (piezas en buen estado)",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "14.4 Cafetera encendida, purgada y lista",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "14.5 Juguera limpia y completa (piezas en buen estado)",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "14.6 Neveras sin derrames (jugos, salsas, agua, restos de comida)",
+    "descripcion": "14. Equipos y Refrigeración"
+   },
+   {
+    "titulo": "15.1 Frutas picadas para el turno",
+    "descripcion": "15. Inventario y Dotación"
+   },
+   {
+    "titulo": "15.2 Postres verificados (fecha de vencimiento, surtidos, preparados)",
+    "descripcion": "15. Inventario y Dotación"
+   },
+   {
+    "titulo": "15.3 Jarabes y siropes preparados para el turno",
+    "descripcion": "15. Inventario y Dotación"
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-E",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "E. Caja y sistemas",
+  "descripcion": "Checklist Maestro de Apertura · 10 puntos",
+  "items": [
+   {
+    "titulo": "16.1 Caja con base verificada",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.2 Billetes ordenados (denominación correcta)",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.3 Cinta del POS instalada y con provisiones extras",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.4 PC en adecuado funcionamiento",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.5 Tablets y datafonos cargados al 100%",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.6 Radios cargados",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.7 Conexión a internet estable",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.8 Software operativo",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.9 Comandera funcionando",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.10 Área de caja limpia, ordenada y sin distractores",
+    "descripcion": "Computador, mesón, impresora, cajones, celulares de empleados organizados"
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-F",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "F. Aseo general",
+  "descripcion": "Checklist Maestro de Apertura · 5 puntos",
+  "items": [
+   {
+    "titulo": "17.1 Canecas lavadas, desinfectadas y con bolsa de color adecuada",
+    "descripcion": "Negra: ordinario · Verde: orgánico · Blanca: reciclable"
+   },
+   {
+    "titulo": "17.2 Bodegas limpias y organizadas",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.3 Área de aseo organizada",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.4 Productos LyD almacenados adecuadamente (separados de alimentos)",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.5 Verificar ausencia o presencia de plagas (equipos, infraestructura, instalaciones)",
+    "descripcion": null
+   }
+  ]
+ },
+ {
+  "codigo": "CHK-APE-G",
+  "tipo": "CHECKLIST",
+  "categoria": "APERTURA",
+  "nombre": "G. Seguridad y riesgos",
+  "descripcion": "Checklist Maestro de Apertura · 7 puntos",
+  "items": [
+   {
+    "titulo": "18.1 Extintores visibles",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.2 Salidas despejadas",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.3 Gas sin fugas",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.4 Llaves seguras",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.5 Alarma desactivada correctamente",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.6 Botiquín completo",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.7 Señalética visible",
+    "descripcion": null
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-A",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "A. Salón y ambientación",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 45 puntos",
+  "items": [
+   {
+    "titulo": "1.1 Superficie limpia (sin grasa, manchas ni residuos)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.2 Bordes y patas de la mesa limpios",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.3 Mesas alineadas según distribución corporativa",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.4 Habladores limpios, rectos y bien ubicados",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.5 Servilleteros llenos al 90%",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.6 Mesa seca (sin humedad por trapeo)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.7 Sin restos del turno anterior",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.8 Sin marcas de copas, vasos o platos",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.9 Sin residuos debajo (papeles, chicles, clavos/puntillas)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "1.10 Punto de limpieza/desinfección disponible (salón)",
+    "descripcion": "1. Mesas – Limpieza y Montaje"
+   },
+   {
+    "titulo": "2.1 Alineadas con la mesa",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.2 Asientos limpios",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.3 Patas limpias",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.4 Respaldos limpios",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.5 Sillas de bebé limpias",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.6 Cinturones funcionales",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.7 Sin tornillos flojos/puntillas sobresalientes",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "2.8 Forros en buen estado",
+    "descripcion": "2. Sillas – Orden y Estado"
+   },
+   {
+    "titulo": "3.1 Playlist correcta según franja",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.2 Elementos de marca visibles",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.3 Volumen estándar (decibeles)",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.4 Pantallas encendidas",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.5 Televisores con contenido correcto",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.6 Aire/ventilación operativa",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.7 Iluminación completa",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.8 Sin olores extraños",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "3.9 Decoración intacta y limpia",
+    "descripcion": "3. Ambientación"
+   },
+   {
+    "titulo": "4.1 Barrido completo",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.2 Trapeado completo",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.3 Sin manchas/chicles",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.4 Sin residuos debajo de mesas",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.5 Sin agua estancada",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.6 Sin grasa",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.7 Escaleras y pasamanos limpios",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.8 Pasillos despejados",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.9 Ventanas limpias",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "4.10 Pisos secos al abrir",
+    "descripcion": "4. Pisos y Pasillos"
+   },
+   {
+    "titulo": "5.1 Barrido y trapeado",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.2 Condiciones operativas verificadas",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.3 Exteriores limpios",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.4 Rejillas/barandas limpias",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.5 Juegos sin grasa/mugre",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.6 Resbaladeros/trampolines limpios",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.7 Basuras retiradas",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   },
+   {
+    "titulo": "5.8 Señalética correcta",
+    "descripcion": "5. Terraza y Juegos Infantiles"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-B",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "B. Baños",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 20 puntos",
+  "items": [
+   {
+    "titulo": "6.1 Inodoros limpios (interior y asiento)",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.2 Lavamanos limpio",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.3 Espejos sin manchas",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.4 Sin mal olor",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.5 Papel no tirado",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.6 Basurero vacío",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.7 Paredes limpias",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.8 Puertas limpias",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.9 Manijas limpias",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "6.10 Piso seco",
+    "descripcion": "6. Limpieza General"
+   },
+   {
+    "titulo": "7.1 Papel higiénico lleno",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "7.2 Jabón lleno",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "7.3 Toallas/secador funcional",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "7.4 Ambientador cargado",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "7.5 Toallas de limpieza retiradas",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "7.6 Papelera con bolsa",
+    "descripcion": "7. Dotación"
+   },
+   {
+    "titulo": "8.1 Luz funcional",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.2 Señalización visible",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.3 Tapas WC funcionales",
+    "descripcion": "8. Seguridad e Higiene"
+   },
+   {
+    "titulo": "8.4 Sin fugas de agua",
+    "descripcion": "8. Seguridad e Higiene"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-C",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "C. Cocina",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 28 puntos",
+  "items": [
+   {
+    "titulo": "10.1 Plancha encendida en temperatura estándar",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.2 Plancha limpia",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.3 Utensilios limpios y desinfectados",
+    "descripcion": "10. Equipos calientes funcionando — Pinzas, espátulas, tablas, cuchillos, porcionadores, cucharones, azafates, bandejas de parrilla"
+   },
+   {
+    "titulo": "10.4 Depósito de grasa vacío (parrilla, plancha, campanas)",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.5 Parrilla encendida en temperatura estándar",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.6 Parrilla sin restos de carbón viejo (pintada)",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.7 Freidora encendida en temperatura estándar",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.8 Aceite claro",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.9 Termómetro a la vista",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.10 Microondas limpio",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.11 Baño María encendido en temperatura estándar",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "10.12 Bandejas de calor funcionales (azafates)",
+    "descripcion": "10. Equipos calientes funcionando"
+   },
+   {
+    "titulo": "11.1 Neveras cerradas",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.2 Temperatura de neveras entre 0 °C y 4 °C / congeladores –18 °C",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.3 Todos los recipientes tapados y rotulados",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.4 Formato de verificación de temperaturas diligenciado",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.5 Interior de congeladores sin escarcha abundante",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.6 Orden interno correcto según mapa de almacenamiento",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.7 Sin derrames (agua, sangre, jugos, salsas)",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "11.8 Bandeja escurridora vacía",
+    "descripcion": "11. Equipos fríos"
+   },
+   {
+    "titulo": "12.1 Personal sin enfermedades infectocontagiosas visibles",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.2 Uniforme completo, limpio y con franja adecuada del día",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.3 Manos lavadas y desinfectadas (validar paso por filtro sanitario)",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.4 Uñas cortas, sin esmalte, sin joyas, sin barba, sin lociones, sin cabellos expuestos",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.5 Trapos rotulados por color (amarillo cocina, verde bar, azul salón, rojo baños)",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.6 Trapos limpios, sin olor ni mugre visible, desinfectados",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.7 Personal no porta celular en zonas de producción",
+    "descripcion": "12. BPM completos"
+   },
+   {
+    "titulo": "12.8 Ausencias y llegadas revisadas y reportadas",
+    "descripcion": "12. BPM completos"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-D",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "D. Bar",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 17 puntos",
+  "items": [
+   {
+    "titulo": "13.1 Superficie limpia y desinfectada",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.2 Jarras limpias y desinfectadas",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.3 Tablas en inmersión con desinfectante",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.4 Cuchillos limpios y desinfectados",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.5 Zumos en proceso de producción (naranja y mandarina)",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.6 Vasos, pocillos, porcionadores y utensilios limpios",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.7 Agua potable disponible",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "13.8 Estantería de licores surtida",
+    "descripcion": "13. Barra limpia"
+   },
+   {
+    "titulo": "14.1 Hielera con hielo limpio",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "14.2 Neveras surtidas (gaseosas, pulpas)",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "14.3 Granizadora limpia y completa",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "14.4 Cafetera encendida, purgada y lista",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "14.5 Juguera limpia y completa",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "14.6 Neveras sin derrames",
+    "descripcion": "14. Equipos y refrigeración"
+   },
+   {
+    "titulo": "15.1 Frutas picadas para el turno",
+    "descripcion": "15. Inventario y dotación"
+   },
+   {
+    "titulo": "15.2 Postres verificados (fechas, surtido)",
+    "descripcion": "15. Inventario y dotación"
+   },
+   {
+    "titulo": "15.3 Jarabes y siropes preparados",
+    "descripcion": "15. Inventario y dotación"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-E",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "E. Caja y sistemas",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 10 puntos",
+  "items": [
+   {
+    "titulo": "16.1 Caja con base verificada",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.2 Billetes ordenados por denominación",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.3 Cinta de POS instalada y provisión extra",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.4 PC en funcionamiento adecuado",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.5 Tablets y datafonos cargados al 100 %",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.6 Radios cargados",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.7 Conexión a internet estable",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.8 Software operativo",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.9 Comandera funcionando",
+    "descripcion": null
+   },
+   {
+    "titulo": "16.10 Área de caja limpia, ordenada y sin distractores",
+    "descripcion": null
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-F",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "F. Aseo general",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 5 puntos",
+  "items": [
+   {
+    "titulo": "17.1 Canecas lavadas, desinfectadas y con bolsa correcta",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.2 Bodegas limpias y organizadas",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.3 Área de aseo organizada",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.4 Productos LyD almacenados correctamente",
+    "descripcion": null
+   },
+   {
+    "titulo": "17.5 Ausencia de plagas",
+    "descripcion": null
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-APE-G",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_APERTURA",
+  "nombre": "G. Seguridad y riesgos",
+  "descripcion": "Auditoría Maestra de Apertura V.01 · 7 puntos",
+  "items": [
+   {
+    "titulo": "18.1 Extintores visibles",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.2 Salidas despejadas",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.3 Gas sin fugas",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.4 Llaves seguras",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.5 Alarma desactivada correctamente",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.6 Botiquín completo",
+    "descripcion": null
+   },
+   {
+    "titulo": "18.7 Señalética visible",
+    "descripcion": null
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-A",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "A. Conducta y actitud operativa",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 7 puntos",
+  "items": [
+   {
+    "titulo": "1.1 Ningún colaborador usa celular en áreas operativas",
+    "descripcion": "1. Prohibición de uso de celular"
+   },
+   {
+    "titulo": "2.1 Uniforme completo y limpio",
+    "descripcion": "2. Presentación personal viva"
+   },
+   {
+    "titulo": "2.2 Malla / gorro puesto permanentemente",
+    "descripcion": "2. Presentación personal viva"
+   },
+   {
+    "titulo": "2.3 Sin joyas, relojes o pulseras durante la operación",
+    "descripcion": "2. Presentación personal viva"
+   },
+   {
+    "titulo": "3.1 No hay grupos conversando fuera de su estación",
+    "descripcion": "3. Comportamiento y actitud"
+   },
+   {
+    "titulo": "3.2 No hay personal sentado en estaciones",
+    "descripcion": "3. Comportamiento y actitud"
+   },
+   {
+    "titulo": "3.3 Actitud activa de servicio visible (salón, caja, bienvenida)",
+    "descripcion": "3. Comportamiento y actitud"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-B",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "B. Servicio y atención al cliente en vivo",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 25 puntos",
+  "items": [
+   {
+    "titulo": "4.1 Cliente recibido de inmediato",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "4.2 Saludo según protocolo de servicio",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "4.3 Acompañamiento a la mesa",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "4.4 Entrega de carta / explicación inicial",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "4.5 Asignación clara de mesero responsable",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "4.6 Primera interacción cordial y clara",
+    "descripcion": "4. Recepción y bienvenida"
+   },
+   {
+    "titulo": "5.1 Seguimiento activo a mesas por líder de servicio",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.2 Plato principal servido en tiempo estándar de la sede",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.3 Retrasos explicados oportunamente al cliente",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.4 Intervención del líder ante quejas",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.5 No colapso de estaciones",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.6 No acumulación de comandas sin atender",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.7 Bebidas llegan antes o junto con los platos",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "5.8 Coordinación cocina–bar–salón visible",
+    "descripcion": "5. Tiempos de servicio"
+   },
+   {
+    "titulo": "6.1 Meseros ubicados en su estación asignada",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "6.2 Revisión de mesa 1 minuto después del plato",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "6.3 Mise en place de servicio abastecido (limón, salsas, azúcar, pitillos, mezcladores)",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "6.4 Control visual constante sin interrumpir",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "6.5 No hay retrasos por descuido",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "6.6 Cuentas entregadas máx. en 3 minutos",
+    "descripcion": "6. Servicio activo"
+   },
+   {
+    "titulo": "7.1 Cliente escuchado sin interrupciones",
+    "descripcion": "7. Manejo de quejas"
+   },
+   {
+    "titulo": "7.2 No se discute con el cliente",
+    "descripcion": "7. Manejo de quejas"
+   },
+   {
+    "titulo": "7.3 Líder interviene en < 2 minutos",
+    "descripcion": "7. Manejo de quejas"
+   },
+   {
+    "titulo": "7.4 Solución inmediata o alternativa ofrecida",
+    "descripcion": "7. Manejo de quejas"
+   },
+   {
+    "titulo": "7.5 Registro de la queja en sistema/novedades",
+    "descripcion": "7. Manejo de quejas"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-C",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "C. Servicio durante pico",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 20 puntos",
+  "items": [
+   {
+    "titulo": "8.1 Líder en piso (no en oficina)",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.2 Personal en estaciones definidas",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.3 Roles claros en cocina",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.4 Roles claros en bar",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.5 No hay personal ocioso",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.6 No hay meseros en cocina/bar sin razón",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.7 Atención fluida de filas",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.8 Monitoreo general del servicio",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "8.9 Caja no colapsada",
+    "descripcion": "8. Organización del pico"
+   },
+   {
+    "titulo": "9.1 Uso correcto de porcionadores",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.2 Platos completos",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.3 Entradas salen antes que fuertes",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.4 Digitación correcta de comandas",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.5 Cocción correcta",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.6 Montaje estándar (foto/carta)",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.7 Presentación limpia (sin huellas/chorreos)",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.8 Temperatura adecuada",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.9 Bebidas sin derrames",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.10 Hielos incluidos",
+    "descripcion": "9. Calidad durante pico"
+   },
+   {
+    "titulo": "9.11 Limpieza no se descuida por presión",
+    "descripcion": "9. Calidad durante pico"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-D",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "D. Operación de cocina en vivo",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 31 puntos",
+  "items": [
+   {
+    "titulo": "10.1 Reposición constante baño maría",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.2 Reposición constante verduras y abarrotes",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.3 Corredores y pasillos libres",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.4 Salsas a temperatura correcta (>65°C)",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.5 Carnes suficientes descongeladas para el turno",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.6 Guacamole fresco sin oxidación",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.7 Disponibilidad de aguacate/banano maduro",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "10.8 Equipo humano completo por estación",
+    "descripcion": "10. Mise en place continua"
+   },
+   {
+    "titulo": "11.1 Plancha operativa",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.2 Freidoras operativas",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.3 Parrilla operativa",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.4 Utensilios limpios entre usos",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.5 Sin derrames excesivos",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.6 Tablas no mezcladas por proceso",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.7 Termómetro visible",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.8 No hay contaminación cruzada",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.9 Azafates limpios",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "11.10 Orden general de estación",
+    "descripcion": "11. Equipos en uso"
+   },
+   {
+    "titulo": "12.1 Estación limpia y organizada",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.2 Mesones limpiados entre cocciones",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.3 Utensilios lavados entre preparaciones",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.4 Pisos sin grasa ni charcos",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.5 Canecas con tapa",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.6 Aspersores con desinfectante",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "12.7 Ausencia de plagas",
+    "descripcion": "12. Limpieza en operación continua"
+   },
+   {
+    "titulo": "13.1 Lavado de manos constante",
+    "descripcion": "13. BPM vivas"
+   },
+   {
+    "titulo": "13.2 Uso de guantes cuando aplica",
+    "descripcion": "13. BPM vivas"
+   },
+   {
+    "titulo": "13.3 Uso adecuado del gorro",
+    "descripcion": "13. BPM vivas"
+   },
+   {
+    "titulo": "13.4 Uso adecuado del tapabocas (si aplica)",
+    "descripcion": "13. BPM vivas"
+   },
+   {
+    "titulo": "13.5 No tocar cara / no hablar sobre alimentos",
+    "descripcion": "13. BPM vivas"
+   },
+   {
+    "titulo": "13.6 Trapos limpios y rotulados",
+    "descripcion": "13. BPM vivas"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-E",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "E. Bar en operación viva",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 13 puntos",
+  "items": [
+   {
+    "titulo": "14.1 Bebidas en tiempo estándar",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.2 No acumulación de pedidos",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.3 Barra despejada",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.4 Derrames limpiados de inmediato",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.5 Hielera limpia",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.6 No acumulación de menaje sucio",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "14.7 Reabastecimiento constante de bebidas/pulpas",
+    "descripcion": "14. Flujo y tiempos"
+   },
+   {
+    "titulo": "15.1 Jugos consistentes (test sensorial aleatorio)",
+    "descripcion": "15. Calidad"
+   },
+   {
+    "titulo": "15.2 Frapeados con textura correcta",
+    "descripcion": "15. Calidad"
+   },
+   {
+    "titulo": "15.3 Café según ficha técnica",
+    "descripcion": "15. Calidad"
+   },
+   {
+    "titulo": "15.4 Postres bien presentados",
+    "descripcion": "15. Calidad"
+   },
+   {
+    "titulo": "15.5 Cristalería fría para cerveza",
+    "descripcion": "15. Calidad"
+   },
+   {
+    "titulo": "15.6 Cristalería limpia",
+    "descripcion": "15. Calidad"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-F",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "F. Caja y administración en turno",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 11 puntos",
+  "items": [
+   {
+    "titulo": "17.1 Sin filas excesivas",
+    "descripcion": "17. Caja"
+   },
+   {
+    "titulo": "17.2 Cajero presente",
+    "descripcion": "17. Caja"
+   },
+   {
+    "titulo": "17.3 POS funcional",
+    "descripcion": "17. Caja"
+   },
+   {
+    "titulo": "17.4 Menuda suficiente",
+    "descripcion": "17. Caja"
+   },
+   {
+    "titulo": "17.5 Comunicación efectiva caja–servicio",
+    "descripcion": "17. Caja"
+   },
+   {
+    "titulo": "18.1 Líder en piso",
+    "descripcion": "18. Administración en turno"
+   },
+   {
+    "titulo": "18.2 Acompaña PQR",
+    "descripcion": "18. Administración en turno"
+   },
+   {
+    "titulo": "18.3 Verifica tiempos",
+    "descripcion": "18. Administración en turno"
+   },
+   {
+    "titulo": "18.4 Supervisa mise en place",
+    "descripcion": "18. Administración en turno"
+   },
+   {
+    "titulo": "18.5 Supervisa actitud",
+    "descripcion": "18. Administración en turno"
+   },
+   {
+    "titulo": "18.6 Supervisa limpieza",
+    "descripcion": "18. Administración en turno"
+   }
+  ]
+ },
+ {
+  "codigo": "AUD-OPC-G",
+  "tipo": "AUDITORIA",
+  "categoria": "AUDITORIA_OPERACION_CONTINUA",
+  "nombre": "G. Continuidad de seguridad",
+  "descripcion": "Auditoría Maestra de Operación Continua V.01 · 8 puntos",
+  "items": [
+   {
+    "titulo": "19.1 Sin cables expuestos",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.2 Sin charcos",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.3 Señalética visible",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.4 Extintores vigentes y sin bloqueo",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.5 No hay fogones desatendidos",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.6 Niños supervisados",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.7 Sin condiciones inseguras visibles",
+    "descripcion": "19. Seguridad en vivo"
+   },
+   {
+    "titulo": "19.8 Vidrios sin fisuras (vitrinas, mostradores, divisores)",
+    "descripcion": "19. Seguridad en vivo"
+   }
+  ]
+ }
+]
