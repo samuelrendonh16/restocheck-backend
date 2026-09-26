@@ -1,0 +1,2912 @@
+{
+ "plantillas": [
+  {
+   "codigo": "CHK-OPC-A",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "A. Conducta y actitud operativa",
+   "descripcion": "Checklist Maestro de Operación Continua · 7 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Ningún colaborador usa celular en áreas operativas",
+     "descripcion": "1. Prohibición de uso de celular",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Uniforme completo y limpio",
+     "descripcion": "2. Presentación personal viva",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Malla/gorro puesto siempre",
+     "descripcion": "2. Presentación personal viva",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Sin joyas durante operación",
+     "descripcion": "2. Presentación personal viva",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.1 No hay “grupos conversando” (personas fuera del sitio de trabajo)",
+     "descripcion": "3. Comportamiento y actitud",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.2 No hay personal sentado en estaciones",
+     "descripcion": "3. Comportamiento y actitud",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.3 Hay actitud de servicio (meseros hacia los clientes – caja – bienvenida)",
+     "descripcion": "3. Comportamiento y actitud",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-B",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "B. Servicio y atención al cliente en vivo",
+   "descripcion": "Checklist Maestro de Operación Continua · 17 puntos",
+   "items": [
+    {
+     "titulo": "5.3 Pasar por las mesas para hacer seguimiento y validar todo ok – lider de servicio",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.4 Plato principal servido en tiempo estándar de cada sede",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.5 Si hay retrasos → se explica",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.6 Si hay queja → líder interviene",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.7 No se colapsan estaciones",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.8 No se acumulen comandas sin atender",
+     "descripcion": "5. Tiempos de servicio",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.1 Meseros en estaciones (definir punto especifico de la zona)",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.2 Revisión de mesas 1 minuto después de que los platos principales lleguen",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.3 Abastecimiento mise en place de servicio (limon, salsas, azucar, pitillos y mezcladores)",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.4 Control visual a mesas sin interrumpir clientes (meseros y lideres)",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.5 No retrasar entrega por descuido",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.6 Llevar cuentas a tiempo – agilidad max 3 minutos",
+     "descripcion": "6. Servicio activo",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.1 Se escucha sin interrumpir al cliente",
+     "descripcion": "7. Manejo de quejas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.2 No se discute con el cliente",
+     "descripcion": "7. Manejo de quejas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.3 Líder intercede en < 2 minutos",
+     "descripcion": "7. Manejo de quejas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.4 Solución inmediata o alternativa",
+     "descripcion": "7. Manejo de quejas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.5 Registro en sistema/novedades",
+     "descripcion": "7. Manejo de quejas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-C",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "C. Servicio durante pico",
+   "descripcion": "Checklist Maestro de Operación Continua · 19 puntos",
+   "items": [
+    {
+     "titulo": "8.1 Líder en piso (no en oficina)",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.2 Personal en estaciones",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.3 Cocina con roles definidos",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.4 Bar con roles definidos",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.5 No hay personal ocioso",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.6 No hay meseros en cocina/bar sin razón",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.7 Se atiende fila con agilidad",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.8 Líder monitorea servicio en general",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.9 No se colapsa servicio en caja",
+     "descripcion": "8. Organización del pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.1 Utilizan adecuadamente los porcionadores",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.2 Se entregan los platos completos",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.3 Entradas salen primero que Fuertes (Verificar digitación correcta de la comanda)",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.5 Cocción correcta",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.6 Montaje estándar (presentación igual a la foto/carta)",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.7 Platos bien presentados (sin huellas /chorreados)",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.8 Platos con temperatura adecuada (calientes)",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.9 No sirven bebidas con derrames",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.10 No olvidan hielos",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "9.11 No descuidan limpieza por la presión",
+     "descripcion": "9. Calidad durante pico",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-D",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "D. Operación de cocina en vivo",
+   "descripcion": "Checklist Maestro de Operación Continua · 29 puntos",
+   "items": [
+    {
+     "titulo": "10.1 Reposición constante (baño maria, ensalada, freidoras, parrilla)",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.2 Reposición constante verduras y abarrotes",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.3 Corredores y pasillos libres",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.4 Salsas a temperatura correcta (mayor a 65°c)",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.5 Tener carnes descongeladas suficientes para el turno",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.6 Guacamole fresco sin oxidación",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.7 Disponibilidad de aguacate y banano maduro",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "10.8 Equipo humano completo por estación",
+     "descripcion": "10. Mise en place continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.1 Plancha operativa",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.2 Freidoras operativas",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.3 Parrilla operativa",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.5 Utensilios limpios entre usos",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.7 Sin derrames excesivos",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.8 No hay tablas mezcladas por proceso",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.9 Termómetro visible",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "11.10 No hay contaminación cruzada",
+     "descripcion": "11. Equipos en uso",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.1 Mantiene su estación limpia y organizada",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.2 Limpiar mesones entre cocciones",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.3 Lavar utensilios entre preparaciones",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.4 Pisos libres de grasa y charcos y canastillas",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.5 Canecas de basura con su respectiva tapa",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.6 Aspersores con solución desinfectante suficiente",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "12.7 Ausencia de plagas (insectos, roedores)",
+     "descripcion": "12. Limpieza en operación continua",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.1 Lavado de manos constante",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.2 Verificar uso de guantes en personas con lesiones",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.3 Uso adecuado del gorro",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.4 Uso adecuado del tapa bocas",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.5 No se toca la cara, no estornuda / habla encima de los alimentos",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "13.6 Trapos en condiciones óptimas de limpieza",
+     "descripcion": "13. BPM vivas",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-E",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "E. Bar en operación viva",
+   "descripcion": "Checklist Maestro de Operación Continua · 13 puntos",
+   "items": [
+    {
+     "titulo": "14.1 Bebidas en tiempo estándar de servicio (Antes de enviar platos fuertes)",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.2 No se acumulan pedidos",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.3 No se bloquea barra de despacho",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.4 No hay derrames sin limpiar",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.5 Hielera con hielo limpio",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.6 No se evidencia acumulación excesiva en barra de recepción de menaje sucio",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "14.7 Reabastecimiento constante de bebidas y pulpas",
+     "descripcion": "14. Flujo y tiempos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.1 Jugos consistentes en su formulación (testeo sensorial aleatorio)",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.2 Frapeado con textura correcta (limonada de coco / limonada frutos rojos)",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.3 Café preparado correctamente (ficha técnica)",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.4 Postres bien presentados (rotulados, sticker de marca)",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.5 Cristalería fría para cerveza",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "15.6 Cristalería limpia y sin manchas",
+     "descripcion": "15. Calidad",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-F",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "F. Caja y gerencia en turno",
+   "descripcion": "Checklist Maestro de Operación Continua · 11 puntos",
+   "items": [
+    {
+     "titulo": "17.1 No se acumulan filas (meseros, clientes en caja)",
+     "descripcion": "17. Caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "17.2 Cajero presente",
+     "descripcion": "17. Caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "17.3 POS sin fallas",
+     "descripcion": "17. Caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "17.4 Menuda y efectivo disponible y suficiente",
+     "descripcion": "17. Caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "17.5 Se evidencia comunicación efectiva entre cajeros y servicio",
+     "descripcion": "17. Caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.1 Líder en piso",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.2 Acompañamiento PQR",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.3 Verifica tiempos",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.4 Supervisa mise en place",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.5 Supervisa actitud",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "18.6 Supervisa limpieza",
+     "descripcion": "18. Administración en turno",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-OPC-G",
+   "tipo": "CHECKLIST",
+   "categoria": "OPERACION_CONTINUA",
+   "nombre": "G. Continuidad de seguridad",
+   "descripcion": "Checklist Maestro de Operación Continua · 8 puntos",
+   "items": [
+    {
+     "titulo": "19.1 No hay cables expuestos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.2 No hay charcos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.3 Señalética visible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.4 Extintores sin bloqueo y fecha vigente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.5 No hay fogones encendidos desatendidos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.6 No hay niños solos sin supervisión",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.7 No hay condiciones inseguras a primera vista",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "19.8 No hay vidrios rotos o fisurados (vitrinas, mostradores, divisores)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-A",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "A. Manejo de cierre de servicio",
+   "descripcion": "Checklist Maestro de Cierre · 25 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Hora de cierre de cocina comunicada y visible",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Cocina NO puede cerrar antes del tiempo oficial",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Si hay clientes en mesas → se atienden con calidad completa",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Últimos pedidos procesados sin presión al cliente",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Protocolo de “última llamada” aplicado con respeto",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Se verifica que la parrilla/freidora/plancha sigan encendidas hasta el cierre real",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Cierre progresivo del mise en place (no abrupto)",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Reporte de tiempos del último pedido",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 Despegar rótulos viejos para rotulo nuevo",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.10 Alimentos tapados y rotulados con su respectiva tapa (ni aluminio ni papel chiche).",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Se respeta el horario oficial de cierre del salón",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Clientes informados de manera amable",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 No se retiran platos o elementos antes de tiempo (sin presionar el cliente)",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Se mantiene la experiencia completa hasta que el cliente salga",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Música continúa hasta la hora de cierre del establecimiento",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Personal NO se sienta ni se relaja antes del cierre real, aplica para lideres",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 No se apagan luces con clientes adentro",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.8 No se recogen sillas antes del cierre en zona donde hallan clientes.",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.9 No barrer ni trapear en las zonas mientras haya clientes dentro del establecimiento",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.1 Si llega un cliente faltando 5 minutos → se atiende",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.2 Se ofrece productos de parrilla previamente autorizados por el administrador",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.3 Se comunica con cordialidad que se acerca el cierre del establecimiento",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.4 Se evita incomodidad o presión por parte del personal hacia los clientes",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.5 Se garantiza calidad completa (temperatura, tiempos, presentación) en todo momento.",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.6 Se comunica al cliente que se adelantarán procesos de cierre",
+     "descripcion": "3. Manejo de clientes tardíos — De forma asertiva. Ejemplo: factura adelantada",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-B",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "B. Salón / servicio",
+   "descripcion": "Checklist Maestro de Cierre · 29 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Mesas limpias y desinfectadas",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Sillas limpias por encima y por debajo",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Sillas alineadas en posición estándar",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Mesones laterales limpios",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Estantes limpios",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Habladores desinfectados",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Servilleteros llenos y limpiados",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Estación de salsas limpia",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 Cubiertos secos, limpios y desinfectados",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.10 Canecas de basura limpias y desinfectadas con su respectiva bolsa",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.11 Cartas limpias y en su lugar (arriba desayuno y almuerzo abajo)",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.12 Toma pedidos limpios y organizados.",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.13 Barra de despachos del bar limpia y desinfectada",
+     "descripcion": "1. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Pisos barridos",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Barrer y trapear debajo de la barra",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 Pisos trapeados (2 pasadas)",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Pisos sin grasa",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Esquinas y rincones libres de mugre",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Escaleras barridas por encima y por debajo",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 Escaleras trapeadas",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.8 Pasillos despejados",
+     "descripcion": "2. Pisos y áreas de tránsito",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.1 Canecas vacías",
+     "descripcion": "3. Basureros",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.2 Bolsas nuevas",
+     "descripcion": "3. Basureros",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.3 Canecas lavadas si hubo derrame y en su lugar.",
+     "descripcion": "3. Basureros",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.4 Sin olores",
+     "descripcion": "3. Basureros",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.1 Música apagada al final del cierre",
+     "descripcion": "4. Ambientación",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.2 Luces apagadas según protocolo",
+     "descripcion": "4. Ambientación",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.3 Velas decorativas apagadas",
+     "descripcion": "4. Ambientación",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.4 Aromas controlados",
+     "descripcion": "4. Ambientación",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-C",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "C. Barra / bar",
+   "descripcion": "Checklist Maestro de Cierre · 18 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Barra limpia y desinfectada",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Superficie seca",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Repisas ordenadas",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Bebidas guardadas con tapa y rotuladas",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Jarras y cristalería lavadas y guardadas",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Tablas de corte lavadas y desinfectadas",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Tapetes lavados y desinfectados",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Cuchillos lavados y guardados",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 Utensilios limpios y desinfectados",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.10 Salseras de cocina limpias y desinfectadas y en su lugar",
+     "descripcion": "1. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Licuadoras desarmadas y lavadas",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Jugueras limpias",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 Granizadora vaciada y limpiada",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Cafetera apagada, vaciada y lavada",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Máquina de café purgada y enjuagada",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Hieleras vaciadas y lavadas",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 Neveras organizadas, surtidas (sin productos abiertos sin tapa)",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.8 Temperatura registrada",
+     "descripcion": "2. Equipos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-D",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "D. Cocina",
+   "descripcion": "Checklist Maestro de Cierre · 37 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Alimentos refrigerados correctamente tapados y rotulados",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Contenedores tapados con su respectiva tapa.",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Todo rotulado (fecha, hora, lote y responsable)",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Salsas guardadas y rotuladas",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Preparaciones del día revisadas y debidamente guardadas",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Aguacate dispuesto para guacamole guardado y rotulado centralizado en un solo recipiente.",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Alimentos almacenados separados por producto",
+     "descripcion": "1. Mise en place (cierre) — No mezclar chicharrones, morcillas, molida, entre otros",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Sopas sobrantes disposición final con administrador el cual toma la decisión de su disposición.",
+     "descripcion": "1. Mise en place (cierre)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Parrilla apagada y limpia sin residuos en las bandejas",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Plancha apagada y limpia",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 Freidoras apagadas",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Aceite filtrado (si aplica)",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Aceite cubierto (si aplica)",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Baño maría vacíos y limpias",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 Sartenes y cacerolas limpios y en su lugar",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.8 Ollas y tapas limpias y en su lugar",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.9 Recipientes plásticos limpios y ordenados",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.10 Azafates limpios y en su lugar",
+     "descripcion": "2. Equipos calientes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.1 Neveras cerradas",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.2 Temperatura anotada en formato correspondiente",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.3 Nada sin tapa",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.4 Nada sin fecha",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.5 Sin derrames internos y externos",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.6 Congeladores cerrados y organizados",
+     "descripcion": "3. Equipos fríos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.1 Mesones lavados",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.2 Mesones desinfectados",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.3 Tablas limpias y en inmersión en desinfectante (hipoclorito para blanquear)",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.4 Pisos trapeados",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.5 Drenajes y canaletas limpios",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.6 Campanas limpias superficialmente",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.7 Basura retirada",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.8 Maquinas lavavajillas desarmadas limpias y desinfectadas",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.9 Canastas de cubiertos limpias",
+     "descripcion": "4. Cocina general",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.1 Trapos sucios en lugar destinado para guardarlos",
+     "descripcion": "5. BPM",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.2 Área de lavado (stewar) limpia y ordenada",
+     "descripcion": "5. BPM",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.3 Detergentes cerrados",
+     "descripcion": "5. BPM",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.4 Productos químicos guardados (si aplica)",
+     "descripcion": "5. BPM",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-E",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "E. Aseo / infraestructura",
+   "descripcion": "Checklist Maestro de Cierre · 15 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Papel repuesto y dentro de los dispensadores",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Jabón repuesto y dentro de los dispensadores",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Toallas repuestas en zonas donde se requieren",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Inodoros limpios y ordenados",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Lavamanos limpio",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Espejos brillantes",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Canecas vacías y con bolsa nueva",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Ausencia de olores desagradables",
+     "descripcion": "1. Baños",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Pasillos limpios",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Escaleras limpias",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 Terraza limpia",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Juegos infantiles limpios y apagados",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Jardines regados (si aplica)",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Paredes sin manchas",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 Vidrios limpios",
+     "descripcion": "2. Zonas comunes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-F",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "F. Caja / domicilios",
+   "descripcion": "Checklist Maestro de Cierre · 9 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Cierre de caja hecho en formato interno",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Sin mesas abiertas (todas deben quedar en verde enviar pantallazo a grupo de WhatsApp)",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Base contada y verificada",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Diferencias reportadas",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Recibos de datafono archivados y adjuntos al cierre",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Reporte de venta por datafono impreso y adjunto al cierre",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Cierre de datafono impreso y adjunto al cierre",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Disponer el cierre en la caja fuerte",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 POS apagado correctamente (si aplica)",
+     "descripcion": "1. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-G",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "G. Seguridad",
+   "descripcion": "Checklist Maestro de Cierre · 16 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Cámaras funcionando correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 DVR grabando correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Alarmas activas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Extintores listos y vigentes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Salidas de emergencia despejadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Gas cerrado",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Agua cerrada (según protocolo)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Llaves guardadas en su respectivo lugar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 Puertas aseguradas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Novedades del día escritas en minuta y grupo de WhatsApp",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Productos faltantes informados",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 Daños reportados mediante grupo de WhatsApp",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Herramientas faltantes solicitadas",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Implementos dañados retirados e informados",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Observaciones para el turno siguiente debidamente reportadas",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 Señalamiento de inconsistencia operativa reportada oportunamente",
+     "descripcion": "2. Reportes",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-I",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "I. Tecnología / sistemas",
+   "descripcion": "Checklist Maestro de Cierre · 7 puntos",
+   "items": [
+    {
+     "titulo": "1 Tablet apagadas y cargando",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2 Radios cargando y organizados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3 Comanderas apagadas y limpias",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4 POS apagado (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5 Cámaras revisadas (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6 Internet estable",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7 Reporte de horario al día en one drive",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "CHK-CIE-J",
+   "tipo": "CHECKLIST",
+   "categoria": "CIERRE",
+   "nombre": "J. Cierre final / supervisión",
+   "descripcion": "Checklist Maestro de Cierre · 6 puntos",
+   "items": [
+    {
+     "titulo": "1 Todo revisado por el líder de turno",
+     "descripcion": "No quedarse sentado esperando el reporte: pasar por todos los puestos supervisando",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2 Checklist diligenciado, firmado y enviado al grupo de WhatsApp",
+     "descripcion": "Con novedades escritas y firmado por el responsable",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3 Hora exacta de cierre",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4 Evidencia fotográfica (versión digital) si aplica",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5 Notas para el Director de Operaciones",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6 Aprobación final: “SEDE CERRADA”",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-A",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "A. Manejo de cierre de servicio",
+   "descripcion": "Auditoría Maestra de Cierre · 25 puntos",
+   "items": [
+    {
+     "titulo": "1.1 Hora de cierre de cocina comunicada y visible",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.2 Cocina NO cierra antes del horario oficial",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.3 Si hay clientes en mesas, se atienden con calidad completa",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.4 Últimos pedidos procesados sin presión al cliente",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.5 Protocolo de “última llamada” aplicado con respeto",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.6 Parrilla, freidora y plancha permanecen encendidas hasta el cierre real",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.7 Cierre progresivo del mise en place (no abrupto)",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.8 Reporte de tiempos del último pedido",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.9 Rótulos viejos retirados para nuevo rotulado",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "1.10 Alimentos tapados y rotulados correctamente (sin aluminio ni papel chicle)",
+     "descripcion": "1. Cierre de cocina (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.1 Se respeta el horario oficial de cierre del salón",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.2 Clientes informados de manera amable",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.3 No se retiran platos o elementos antes de tiempo",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.4 Experiencia completa garantizada hasta salida del cliente",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.5 Música activa hasta la hora oficial de cierre",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.6 Personal NO se sienta ni se relaja antes del cierre real",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.7 No se apagan luces con clientes dentro",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.8 No se recogen sillas en zonas con clientes",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "2.9 No se barre ni trapea mientras haya clientes",
+     "descripcion": "2. Cierre del salón (horario exacto)",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.1 Clientes a 5 minutos del cierre son atendidos",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.2 Oferta de productos autorizados por administrador",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.3 Comunicación cordial sobre cercanía del cierre",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.4 Sin presión ni incomodidad hacia el cliente",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.5 Calidad completa garantizada (tiempo, temperatura, presentación)",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "3.6 Comunicación asertiva de procesos adelantados (factura anticipada)",
+     "descripcion": "3. Manejo de clientes tardíos",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-B",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "B. Salón / servicio",
+   "descripcion": "Auditoría Maestra de Cierre · 13 puntos",
+   "items": [
+    {
+     "titulo": "4.1 Mesas limpias y desinfectadas",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.2 Sillas limpias por encima y por debajo",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.3 Sillas alineadas según estándar",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.4 Mesones laterales limpios",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.5 Estantes limpios",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.6 Habladores desinfectados",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.7 Servilleteros llenos y limpios",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.8 Estación de salsas limpia",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.9 Cubiertos secos, limpios y desinfectados",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.10 Canecas limpias, desinfectadas y con bolsa",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.11 Cartas limpias y organizadas (desayuno/almuerzo)",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.12 Toma pedidos limpios y organizados",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "4.13 Barra de despacho del bar limpia y desinfectada",
+     "descripcion": "4. Limpieza profunda del salón",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-C",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "C. Barra / bar",
+   "descripcion": "Auditoría Maestra de Cierre · 10 puntos",
+   "items": [
+    {
+     "titulo": "5.1 Barra limpia y desinfectada",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.2 Superficie seca",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.3 Repisas ordenadas",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.4 Bebidas guardadas, tapadas y rotuladas",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.5 Jarras y cristalería lavadas y guardadas",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.6 Tablas de corte lavadas y desinfectadas",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.7 Tapetes lavados y desinfectados",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.8 Cuchillos lavados y guardados",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.9 Utensilios limpios y desinfectados",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "5.10 Salseras limpias, desinfectadas y en su lugar",
+     "descripcion": "5. Limpieza profunda de estación de bar",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-D",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "D. Cocina",
+   "descripcion": "Auditoría Maestra de Cierre · 8 puntos",
+   "items": [
+    {
+     "titulo": "6.1 Alimentos refrigerados, tapados y rotulados",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.2 Contenedores con tapa correspondiente",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.3 Todo rotulado (fecha, hora, lote, responsable)",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.4 Salsas guardadas y rotuladas",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.5 Preparaciones del día revisadas y guardadas",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.6 Aguacate centralizado y rotulado",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.7 Alimentos separados por producto",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "6.8 Disposición de sopas definida por administrador",
+     "descripcion": "6. Mise en place – cierre",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-E",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "E. Caja / domicilios",
+   "descripcion": "Auditoría Maestra de Cierre · 5 puntos",
+   "items": [
+    {
+     "titulo": "7.1 Cierre diligenciado en formato interno",
+     "descripcion": "7. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.2 Sin mesas abiertas (todas en verde – evidencia enviada)",
+     "descripcion": "7. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.3 Base contada y verificada",
+     "descripcion": "7. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.4 Diferencias reportadas",
+     "descripcion": "7. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "7.5 Recibos y reportes de datafono archivados",
+     "descripcion": "7. Cierre de caja",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-G",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "G. Seguridad",
+   "descripcion": "Auditoría Maestra de Cierre · 6 puntos",
+   "items": [
+    {
+     "titulo": "8.1 Cámaras funcionando correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.2 DVR grabando correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.3 Alarmas activas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.4 Extintores vigentes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.5 Gas y agua cerrados según protocolo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "8.6 Puertas aseguradas y llaves en su lugar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-H",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "H. Reportes y novedades",
+   "descripcion": "Auditoría Maestra de Cierre · 7 puntos",
+   "items": [
+    {
+     "titulo": "H.1 Novedades del día escritas en minuta y grupo de WhatsApp",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.2 Productos faltantes informados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.3 Daños reportados mediante grupo de WhatsApp",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.4 Herramientas faltantes solicitadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.5 Implementos dañados retirados e informados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.6 Observaciones para el turno siguiente debidamente reportadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "H.7 Señalamiento de inconsistencia operativa reportada oportunamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-I",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "I. Tecnología/sistemas",
+   "descripcion": "Auditoría Maestra de Cierre · 7 puntos",
+   "items": [
+    {
+     "titulo": "I.1 Tablets apagadas y cargando",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.2 Radios cargando y organizados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.3 Comanderas apagadas y limpias",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.4 POS apagado (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.5 Cámaras revisadas (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.6 Internet estable",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "I.7 Reporte de horario al día en OneDrive",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-CIE-J",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_CIERRE",
+   "nombre": "J. Cierre final / supervisión",
+   "descripcion": "Auditoría Maestra de Cierre · 6 puntos",
+   "items": [
+    {
+     "titulo": "J.1 Todo revisado por el líder de turno",
+     "descripcion": "No quedarse sentado esperando el reporte: pasar por todos los puestos supervisando",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "J.2 Checklist diligenciado, firmado y enviado al grupo de WhatsApp",
+     "descripcion": "Con novedades escritas y firmado por el responsable",
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "J.3 Hora exacta de cierre registrada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "J.4 Evidencia fotográfica (versión digital) si aplica",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "J.5 Notas para el Director de Operaciones",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "J.6 Aprobación final registrada: “SEDE CERRADA”",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-A",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "A. Conducta y actitud operativa",
+   "descripcion": "Auditoría Sorpresa (Lite) · 7 puntos",
+   "items": [
+    {
+     "titulo": "A.1 Ningún colaborador usa celular en áreas operativas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.2 Uniforme completo y limpio",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.3 Malla/gorro puesto correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.4 Sin joyas durante la operación",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.5 No hay grupos conversando fuera de su estación",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.6 No hay personal sentado en estaciones",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.7 Actitud de servicio visible hacia clientes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-B",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "B. Servicio y atención al cliente",
+   "descripcion": "Auditoría Sorpresa (Lite) · 8 puntos",
+   "items": [
+    {
+     "titulo": "B.1 Recepción y bienvenida acorde al protocolo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.2 Meseros ubicados en su estación asignada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.3 Seguimiento activo a mesas durante el servicio",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.4 Tiempos de servicio razonables según sede",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.5 Bebidas entregadas antes o junto con los platos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.6 Entradas entregadas antes de platos fuertes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.7 Manejo adecuado de quejas (sin discusión)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.8 Cierre de cuentas oportuno (≤3 minutos)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-C",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "C. Cocina en operación viva",
+   "descripcion": "Auditoría Sorpresa (Lite) · 9 puntos",
+   "items": [
+    {
+     "titulo": "C.1 Mise en place suficiente para el turno",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.2 Uso de porcionadores según ficha técnica",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.3 Platos entregados completos según estándar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.4 Cocción correcta de los alimentos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.5 Montaje estándar (presentación uniforme)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.6 Temperatura adecuada de los platos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.7 Limpieza básica de estaciones durante operación",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.8 Utensilios limpios entre preparaciones",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.9 No hay contaminación cruzada visible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-D",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "D. Bar en operación",
+   "descripcion": "Auditoría Sorpresa (Lite) · 5 puntos",
+   "items": [
+    {
+     "titulo": "D.1 Bebidas preparadas en tiempo estándar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.2 No acumulación de pedidos en barra",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.3 Barra de despacho despejada y limpia",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.4 Hielera con hielo limpio disponible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.5 Reabastecimiento constante de bebidas y pulpas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-E",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "E. Caja y control",
+   "descripcion": "Auditoría Sorpresa (Lite) · 4 puntos",
+   "items": [
+    {
+     "titulo": "E.1 Caja operativa y atendida",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.2 POS funcionando correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.3 No hay filas excesivas en caja",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.4 Comunicación efectiva caja – servicio",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-SOR-F",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_SORPRESA",
+   "nombre": "F. Seguridad operativa",
+   "descripcion": "Auditoría Sorpresa (Lite) · 4 puntos",
+   "items": [
+    {
+     "titulo": "F.1 Pisos sin charcos ni grasa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "F.2 Extintores visibles y sin bloqueo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "F.3 Señalética visible y en buen estado",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "F.4 No hay cables expuestos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-A",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "A. Liderazgo y control en pico",
+   "descripcion": "Auditoría de Hora Pico · 5 puntos",
+   "items": [
+    {
+     "titulo": "A.1 Líder visible en piso (no en oficina)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.2 Roles definidos por estación (servicio, cocina, bar)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.3 No hay personal ocioso",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.4 No hay meseros en cocina o bar sin razón operativa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.5 Control general del flujo operativo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-B",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "B. Servicio bajo presión",
+   "descripcion": "Auditoría de Hora Pico · 10 puntos",
+   "items": [
+    {
+     "titulo": "B.1 Recepción al cliente no se descuida",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.2 Meseros ubicados en su estación asignada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.3 Seguimiento activo a mesas durante pico",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.4 No se acumulan comandas sin atender",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.5 Entradas salen antes que platos fuertes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.6 Bebidas entregadas antes o junto con los platos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.7 Manejo adecuado de errores y quejas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.8 Comunicación clara entre servicio y cocina",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.9 No hay presión al cliente por afán",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.10 Cierre de cuentas fluido y ordenado",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-C",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "C. Cocina en pico",
+   "descripcion": "Auditoría de Hora Pico · 10 puntos",
+   "items": [
+    {
+     "titulo": "C.1 Uso de porcionadores según ficha técnica",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.2 Platos completos según estándar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.3 Cocción correcta bajo presión",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.4 Montaje estándar (presentación uniforme)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.5 Temperatura adecuada de los platos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.6 Limpieza mínima sostenida durante el pico",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.7 Utensilios limpios entre usos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.8 No contaminación cruzada visible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.9 Mise en place suficiente para el pico",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.10 Equipos calientes operativos (parrilla, plancha, freidora)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-D",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "D. Bar en hora pico",
+   "descripcion": "Auditoría de Hora Pico · 5 puntos",
+   "items": [
+    {
+     "titulo": "D.1 Bebidas preparadas en tiempo estándar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.2 No acumulación de pedidos en barra",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.3 Barra de despacho despejada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.4 Hielera con hielo limpio disponible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.5 Calidad consistente en bebidas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-E",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "E. Caja en pico",
+   "descripcion": "Auditoría de Hora Pico · 3 puntos",
+   "items": [
+    {
+     "titulo": "E.1 No hay filas excesivas en caja",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.2 Cajero presente y activo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.3 POS funcionando sin fallas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PIC-F",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_HORA_PICO",
+   "nombre": "F. Seguridad en pico",
+   "descripcion": "Auditoría de Hora Pico · 2 puntos",
+   "items": [
+    {
+     "titulo": "F.1 Pisos sin grasa ni charcos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "F.2 No hay condiciones inseguras visibles",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRA-A",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PREAPERTURA",
+   "nombre": "A. Trazabilidad del cierre anterior",
+   "descripcion": "Auditoría de Preapertura · 10 puntos",
+   "items": [
+    {
+     "titulo": "A.1 Checklist de cierre diligenciado completamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.2 Checklist de cierre enviado al grupo oficial de WhatsApp",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.3 Novedades del cierre anterior reportadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.4 Evidencia fotográfica del cierre adjunta (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.5 Hora exacta de cierre registrada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.6 Alimentos del cierre correctamente tapados y rotulados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.7 Neveras y congeladores cerrados y organizados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.8 Cocina ordenada según protocolo de cierre",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.9 Salón limpio y ordenado al inicio de la jornada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.10 Caja cerrada correctamente la noche anterior",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRA-B",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PREAPERTURA",
+   "nombre": "B. Cocina",
+   "descripcion": "Auditoría de Preapertura · 10 puntos",
+   "items": [
+    {
+     "titulo": "B.1 Mise en place disponible según programación del turno",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.2 Insumos críticos disponibles (carbón, gas, agua, aceite)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.3 Equipos fríos en temperatura adecuada",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.4 Equipos calientes listos para encender",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.5 Mesones limpios y desinfectados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.6 Pisos secos y sin grasa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.7 Utensilios limpios y organizados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.8 Salsas completas y en condiciones correctas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.9 Tablas de corte por color disponibles",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.10 BPM personal cumplidas al ingreso",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRA-C",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PREAPERTURA",
+   "nombre": "C. Salón y baños",
+   "descripcion": "Auditoría de Preapertura · 9 puntos",
+   "items": [
+    {
+     "titulo": "C.1 Mesas limpias y correctamente montadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.2 Sillas limpias y alineadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.3 Pisos secos y limpios",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.4 Baños limpios y desinfectados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.5 Dotación completa en baños",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.6 Ausencia de olores desagradables",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.7 Iluminación completa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.8 Ambientación correcta (música, pantallas)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.9 Basuras retiradas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRA-D",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PREAPERTURA",
+   "nombre": "D. Caja y sistemas",
+   "descripcion": "Auditoría de Preapertura · 5 puntos",
+   "items": [
+    {
+     "titulo": "D.1 Caja lista para operar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.2 POS operativo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.3 Tablets cargadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.4 Internet estable",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.5 Horarios visibles y actualizados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRA-E",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PREAPERTURA",
+   "nombre": "E. Seguridad preapertura",
+   "descripcion": "Auditoría de Preapertura · 3 puntos",
+   "items": [
+    {
+     "titulo": "E.1 Salidas despejadas",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.2 Extintores visibles y vigentes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.3 No hay condiciones inseguras visibles",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-A",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "A. Disponibilidad real de servicio",
+   "descripcion": "Auditoría de Pre-cierre · 7 puntos",
+   "items": [
+    {
+     "titulo": "A.1 Cocina operativa hasta el horario oficial",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.2 Parrilla encendida y disponible",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.3 Plancha encendida y operativa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.4 Freidoras encendidas y con aceite apto",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.5 Baño maría activo (si aplica)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.6 Mise en place disponible (no desmontado)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "A.7 Insumos críticos disponibles (carne, acompañantes, bebidas)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-B",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "B. Actitud y conducta del personal",
+   "descripcion": "Auditoría de Pre-cierre · 5 puntos",
+   "items": [
+    {
+     "titulo": "B.1 No hay presión al cliente para cerrar",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.2 Lenguaje corporal adecuado (no afán, no fastidio)",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.3 Meseros activos y atentos",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.4 Personal no sentado ni relajado antes del cierre",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "B.5 Líder presente y visible en piso",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-C",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "C. Servicio al cliente en pre-cierre",
+   "descripcion": "Auditoría de Pre-cierre · 5 puntos",
+   "items": [
+    {
+     "titulo": "C.1 Clientes atendidos con experiencia completa",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.2 No se recogen mesas con clientes sentados",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.3 Música activa durante atención a clientes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.4 Iluminación completa mientras haya clientes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "C.5 No se barren ni trapean áreas con clientes",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-D",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "D. Registro y comunicación de cierre",
+   "descripcion": "Auditoría de Pre-cierre · 4 puntos",
+   "items": [
+    {
+     "titulo": "D.1 Hora de cierre comunicada correctamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.2 Últimos pedidos procesados sin rechazo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.3 No hay comanda bloqueada o retenida",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "D.4 Caja operativa hasta último cliente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-E",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "E. Preparación correcta para cierre real",
+   "descripcion": "Auditoría de Pre-cierre · 3 puntos",
+   "items": [
+    {
+     "titulo": "E.1 No se inicia limpieza profunda antes del cierre real",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.2 Equipos no apagados anticipadamente",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    },
+    {
+     "titulo": "E.3 Mise en place no guardado antes de tiempo",
+     "descripcion": null,
+     "tipoRespuesta": "CUMPLE_NO_CUMPLE"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-F",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "F. Observaciones críticas de auditoría",
+   "descripcion": "Auditoría de Pre-cierre · 3 puntos",
+   "items": [
+    {
+     "titulo": "F.1 Se evidencian prácticas de cierre anticipado",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    },
+    {
+     "titulo": "F.2 Se identifican reincidencias previas",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    },
+    {
+     "titulo": "F.3 Se requiere acción correctiva inmediata",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    }
+   ]
+  },
+  {
+   "codigo": "AUD-PRC-G",
+   "tipo": "AUDITORIA",
+   "categoria": "AUDITORIA_PRECIERRE",
+   "nombre": "G. Cierre de auditoría",
+   "descripcion": "Auditoría de Pre-cierre · 3 puntos",
+   "items": [
+    {
+     "titulo": "G.1 Auditoría realizada sin previo aviso",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    },
+    {
+     "titulo": "G.2 Responsable en turno informado",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    },
+    {
+     "titulo": "G.3 Reporte enviado a Dirección de Operaciones",
+     "descripcion": null,
+     "tipoRespuesta": "CHECKBOX"
+    }
+   ]
+  }
+ ],
+ "actualizaciones": [
+  {
+   "codigo": "AUD-APE-A",
+   "antes": "3.1 Playlist correcta según franja",
+   "despues": "3.1 Playlist correcta según franja horaria"
+  }
+ ]
+}
