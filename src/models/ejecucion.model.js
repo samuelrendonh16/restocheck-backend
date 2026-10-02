@@ -8,74 +8,75 @@ const { getPool } = require('../config/database');
  * Iniciar una nueva ejecución
  */
 async function iniciarEjecucion(plantillaId, sedeId, usuarioId) {
-    const pool = getPool();
+    // Cada query es un viaje de red a la BD: se agrupa todo en 4 queries dentro de
+    // una transacción (antes eran 5 + 1 INSERT por item, ~50 viajes en una plantilla de 45 items).
+    const client = await getPool().connect();
+    let plantilla, items, ejecucionId;
 
-    // 1. Obtener datos de la plantilla
-    const plantillaResult = await pool.query(`
-        SELECT
-            p.PlantillaID AS "PlantillaID", p.Nombre AS "Nombre", p.Version AS "Version",
-            cp.Nombre AS "CategoriaNombre"
-        FROM Plantilla p
-        INNER JOIN CategoriaPlantilla cp ON p.CategoriaID = cp.CategoriaID
-        WHERE p.PlantillaID = $1 AND p.Activa = TRUE
-    `, [plantillaId]);
+    try {
+        await client.query('BEGIN');
 
-    if (plantillaResult.rows.length === 0) {
-        throw new Error('Plantilla no encontrada');
-    }
+        // 1. Datos de plantilla, sede y usuario en una sola consulta
+        const datosResult = await client.query(`
+            SELECT
+                p.Nombre AS "Nombre", p.Version AS "Version",
+                cp.Nombre AS "CategoriaNombre",
+                (SELECT Nombre FROM Sede WHERE SedeID = $2) AS "NombreSede",
+                (SELECT NombreCompleto FROM Usuario WHERE UsuarioID = $3) AS "NombreUsuario"
+            FROM Plantilla p
+            INNER JOIN CategoriaPlantilla cp ON p.CategoriaID = cp.CategoriaID
+            WHERE p.PlantillaID = $1 AND p.Activa = TRUE
+        `, [plantillaId, sedeId, usuarioId]);
 
-    const plantilla = plantillaResult.rows[0];
+        if (datosResult.rows.length === 0) {
+            throw new Error('Plantilla no encontrada');
+        }
 
-    // 2. Obtener datos de sede
-    const sedeResult = await pool.query(
-        `SELECT Nombre AS "Nombre" FROM Sede WHERE SedeID = $1`,
-        [sedeId]
-    );
-    const nombreSede = sedeResult.rows[0]?.Nombre || 'Sin sede';
+        plantilla = datosResult.rows[0];
 
-    // 3. Obtener datos de usuario
-    const usuarioResult = await pool.query(
-        `SELECT NombreCompleto AS "NombreCompleto" FROM Usuario WHERE UsuarioID = $1`,
-        [usuarioId]
-    );
-    const nombreUsuario = usuarioResult.rows[0]?.NombreCompleto || 'Sin usuario';
+        // 2. Items de la plantilla
+        const itemsResult = await client.query(`
+            SELECT ItemID AS "ItemID", Titulo AS "Titulo", Orden AS "Orden",
+                   EsCritico AS "EsCritico", TipoRespuesta AS "TipoRespuesta", Descripcion AS "Descripcion"
+            FROM PlantillaItem
+            WHERE PlantillaID = $1 AND Activo = TRUE
+            ORDER BY Orden
+        `, [plantillaId]);
 
-    // 4. Obtener items de la plantilla
-    const itemsResult = await pool.query(`
-        SELECT ItemID AS "ItemID", Titulo AS "Titulo", Orden AS "Orden",
-               EsCritico AS "EsCritico", TipoRespuesta AS "TipoRespuesta", Descripcion AS "Descripcion"
-        FROM PlantillaItem
-        WHERE PlantillaID = $1 AND Activo = TRUE
-        ORDER BY Orden
-    `, [plantillaId]);
+        items = itemsResult.rows;
 
-    const items = itemsResult.rows;
-
-    // 5. Crear la ejecución
-    const insertResult = await pool.query(`
-        INSERT INTO Ejecucion (
-            PlantillaID, SedeID, UsuarioID, FechaEjecucion, HoraInicio,
-            Estado, ItemsTotal, ItemsCompletados, ItemsCumplidos, ItemsNoCumplidos,
-            NombrePlantilla, VersionPlantilla, NombreSede, NombreUsuario
-        )
-        VALUES (
-            $1, $2, $3, CURRENT_DATE, CURRENT_TIME,
-            'EN_PROGRESO', $4, 0, 0, 0,
-            $5, $6, $7, $8
-        )
-        RETURNING EjecucionID AS "EjecucionID"
-    `, [plantillaId, sedeId, usuarioId, items.length, plantilla.Nombre, plantilla.Version, nombreSede, nombreUsuario]);
-
-    const ejecucionId = insertResult.rows[0].EjecucionID;
-
-    // 6. Crear los detalles (un registro por cada item)
-    for (const item of items) {
-        await pool.query(`
-            INSERT INTO EjecucionDetalle (
-                EjecucionID, ItemID, TituloItem, OrdenItem, EsCritico
+        // 3. Crear la ejecución
+        const insertResult = await client.query(`
+            INSERT INTO Ejecucion (
+                PlantillaID, SedeID, UsuarioID, FechaEjecucion, HoraInicio,
+                Estado, ItemsTotal, ItemsCompletados, ItemsCumplidos, ItemsNoCumplidos,
+                NombrePlantilla, VersionPlantilla, NombreSede, NombreUsuario
             )
-            VALUES ($1, $2, $3, $4, $5)
-        `, [ejecucionId, item.ItemID, item.Titulo, item.Orden, item.EsCritico]);
+            VALUES (
+                $1, $2, $3, CURRENT_DATE, CURRENT_TIME,
+                'EN_PROGRESO', $4, 0, 0, 0,
+                $5, $6, $7, $8
+            )
+            RETURNING EjecucionID AS "EjecucionID"
+        `, [plantillaId, sedeId, usuarioId, items.length, plantilla.Nombre, plantilla.Version,
+            plantilla.NombreSede || 'Sin sede', plantilla.NombreUsuario || 'Sin usuario']);
+
+        ejecucionId = insertResult.rows[0].EjecucionID;
+
+        // 4. Crear todos los detalles (un registro por item) en un solo INSERT
+        await client.query(`
+            INSERT INTO EjecucionDetalle (EjecucionID, ItemID, TituloItem, OrdenItem, EsCritico)
+            SELECT $1, ItemID, Titulo, Orden, EsCritico
+            FROM PlantillaItem
+            WHERE PlantillaID = $2 AND Activo = TRUE
+        `, [ejecucionId, plantillaId]);
+
+        await client.query('COMMIT');
+    } catch (err) {
+        await client.query('ROLLBACK');
+        throw err;
+    } finally {
+        client.release();
     }
 
     // 7. Retornar la ejecución con sus items
