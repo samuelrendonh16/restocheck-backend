@@ -5,6 +5,11 @@
 // Cargar variables de entorno PRIMERO
 require('dotenv').config();
 
+// Hora de Colombia para todo el proceso (Railway corre en UTC).
+// Debe ir antes de cualquier uso de Date para que pg interprete bien
+// las columnas TIMESTAMP (guardadas en hora de Colombia).
+process.env.TZ = require('./src/utils/fecha').ZONA_HORARIA;
+
 const app = require('./src/app');
 const { connectDB } = require('./src/config/database');
 

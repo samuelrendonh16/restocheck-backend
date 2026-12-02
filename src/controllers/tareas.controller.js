@@ -3,6 +3,7 @@
  */
 
 const plantillaModel = require('../models/plantilla.model');
+const { hoyColombia } = require('../utils/fecha');
 const ejecucionModel = require('../models/ejecucion.model');
 const rolModel = require('../models/rol.model');
 
@@ -195,7 +196,7 @@ async function getEstadoCategorias(req, res, next) {
         const { fecha } = req.query;
         
         // Si no se pasa fecha, usar hoy
-        const fechaConsulta = fecha || new Date().toISOString().split('T')[0];
+        const fechaConsulta = fecha || hoyColombia();
         
         console.log('📥 Obteniendo estado para sede:', sedeId, 'tipo:', tipo, 'fecha:', fechaConsulta);
         
@@ -259,7 +260,7 @@ async function getEstadoPlantillas(req, res, next) {
         const { categoriaId, sedeId } = req.params;
         const { fecha } = req.query;
         
-        const fechaConsulta = fecha || new Date().toISOString().split('T')[0];
+        const fechaConsulta = fecha || hoyColombia();
         
         console.log('📥 Estado plantillas - categoría:', categoriaId, 'sede:', sedeId, 'fecha:', fechaConsulta);
         

@@ -1,3 +1,4 @@
+const { hoyColombia, haceUnMesColombia } = require('../utils/fecha');
 const reportesModel = require('../models/reportes.model');
 
 /**
@@ -9,15 +10,8 @@ async function getCompliance(req, res, next) {
         const { inicio, fin } = req.query;
 
         // Si no se pasan fechas, usar el último mes por defecto
-        const hoy = new Date();
-        const fechaFin = fin || hoy.toISOString().split('T')[0];
-
-        let fechaInicio = inicio;
-        if (!fechaInicio) {
-            const haceUnMes = new Date(hoy);
-            haceUnMes.setMonth(hoy.getMonth() - 1);
-            fechaInicio = haceUnMes.toISOString().split('T')[0];
-        }
+        const fechaFin = fin || hoyColombia();
+        const fechaInicio = inicio || haceUnMesColombia();
 
         console.log('📥 Compliance - empresa:', empresaId, 'rango:', fechaInicio, 'a', fechaFin);
 
@@ -46,15 +40,8 @@ async function getIncidencias(req, res, next) {
         const { empresaId } = req.params;
         const { inicio, fin } = req.query;
 
-        const hoy = new Date();
-        const fechaFin = fin || hoy.toISOString().split('T')[0];
-
-        let fechaInicio = inicio;
-        if (!fechaInicio) {
-            const haceUnMes = new Date(hoy);
-            haceUnMes.setMonth(hoy.getMonth() - 1);
-            fechaInicio = haceUnMes.toISOString().split('T')[0];
-        }
+        const fechaFin = fin || hoyColombia();
+        const fechaInicio = inicio || haceUnMesColombia();
 
         console.log('📥 Incidencias - empresa:', empresaId, 'rango:', fechaInicio, 'a', fechaFin);
 
@@ -83,15 +70,8 @@ async function getRanking(req, res, next) {
         const { empresaId } = req.params;
         const { inicio, fin } = req.query;
 
-        const hoy = new Date();
-        const fechaFin = fin || hoy.toISOString().split('T')[0];
-
-        let fechaInicio = inicio;
-        if (!fechaInicio) {
-            const haceUnMes = new Date(hoy);
-            haceUnMes.setMonth(hoy.getMonth() - 1);
-            fechaInicio = haceUnMes.toISOString().split('T')[0];
-        }
+        const fechaFin = fin || hoyColombia();
+        const fechaInicio = inicio || haceUnMesColombia();
 
         console.log('📥 Ranking - empresa:', empresaId, 'rango:', fechaInicio, 'a', fechaFin);
 

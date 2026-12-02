@@ -1,4 +1,5 @@
 const panelModel = require('../models/panel.model');
+const { hoyColombia } = require('../utils/fecha');
 
 /**
  * GET /api/panel/resumen/:sedeId?fecha=YYYY-MM-DD
@@ -8,7 +9,7 @@ async function getResumen(req, res, next) {
         const { sedeId } = req.params;
         const { fecha } = req.query;
 
-        const fechaConsulta = fecha || new Date().toISOString().split('T')[0];
+        const fechaConsulta = fecha || hoyColombia();
 
         console.log('📥 Panel resumen - sede:', sedeId, 'fecha:', fechaConsulta);
 

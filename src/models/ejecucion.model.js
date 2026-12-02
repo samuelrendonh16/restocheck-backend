@@ -3,6 +3,7 @@
  */
 
 const { getPool } = require('../config/database');
+const { hoyColombia } = require('../utils/fecha');
 
 /**
  * Iniciar una nueva ejecución
@@ -12,9 +13,23 @@ async function iniciarEjecucion(plantillaId, sedeId, usuarioId) {
     // una transacción (antes eran 5 + 1 INSERT por item, ~50 viajes en una plantilla de 45 items).
     const client = await getPool().connect();
     let plantilla, items, ejecucionId;
+    let yaExistia = false;
 
     try {
         await client.query('BEGIN');
+
+        // 0. Evitar duplicados (doble toque, dos pestañas, reintentos de red):
+        //    el lock serializa los inicios de la misma plantilla+sede, y si ya hay
+        //    una ejecución hoy se devuelve esa en vez de crear otra.
+        await client.query('SELECT pg_advisory_xact_lock($1, $2)', [plantillaId, sedeId]);
+        const existente = await client.query(`
+            SELECT 1 FROM Ejecucion
+            WHERE PlantillaID = $1 AND SedeID = $2 AND FechaEjecucion = CURRENT_DATE
+            LIMIT 1
+        `, [plantillaId, sedeId]);
+        if (existente.rows.length > 0) {
+            yaExistia = true;
+        }
 
         // 1. Datos de plantilla, sede y usuario en una sola consulta
         const datosResult = await client.query(`
@@ -34,49 +49,62 @@ async function iniciarEjecucion(plantillaId, sedeId, usuarioId) {
 
         plantilla = datosResult.rows[0];
 
-        // 2. Items de la plantilla
-        const itemsResult = await client.query(`
-            SELECT ItemID AS "ItemID", Titulo AS "Titulo", Orden AS "Orden",
-                   EsCritico AS "EsCritico", TipoRespuesta AS "TipoRespuesta", Descripcion AS "Descripcion"
-            FROM PlantillaItem
-            WHERE PlantillaID = $1 AND Activo = TRUE
-            ORDER BY Orden
-        `, [plantillaId]);
+        if (yaExistia) {
+            await client.query('COMMIT');
+        } else {
 
-        items = itemsResult.rows;
+            // 2. Items de la plantilla
+            const itemsResult = await client.query(`
+                SELECT ItemID AS "ItemID", Titulo AS "Titulo", Orden AS "Orden",
+                       EsCritico AS "EsCritico", TipoRespuesta AS "TipoRespuesta", Descripcion AS "Descripcion"
+                FROM PlantillaItem
+                WHERE PlantillaID = $1 AND Activo = TRUE
+                ORDER BY Orden
+            `, [plantillaId]);
 
-        // 3. Crear la ejecución
-        const insertResult = await client.query(`
-            INSERT INTO Ejecucion (
-                PlantillaID, SedeID, UsuarioID, FechaEjecucion, HoraInicio,
-                Estado, ItemsTotal, ItemsCompletados, ItemsCumplidos, ItemsNoCumplidos,
-                NombrePlantilla, VersionPlantilla, NombreSede, NombreUsuario
-            )
-            VALUES (
-                $1, $2, $3, CURRENT_DATE, CURRENT_TIME,
-                'EN_PROGRESO', $4, 0, 0, 0,
-                $5, $6, $7, $8
-            )
-            RETURNING EjecucionID AS "EjecucionID"
-        `, [plantillaId, sedeId, usuarioId, items.length, plantilla.Nombre, plantilla.Version,
-            plantilla.NombreSede || 'Sin sede', plantilla.NombreUsuario || 'Sin usuario']);
+            items = itemsResult.rows;
 
-        ejecucionId = insertResult.rows[0].EjecucionID;
+            // 3. Crear la ejecución
+            const insertResult = await client.query(`
+                INSERT INTO Ejecucion (
+                    PlantillaID, SedeID, UsuarioID, FechaEjecucion, HoraInicio,
+                    Estado, ItemsTotal, ItemsCompletados, ItemsCumplidos, ItemsNoCumplidos,
+                    NombrePlantilla, VersionPlantilla, NombreSede, NombreUsuario
+                )
+                VALUES (
+                    $1, $2, $3, CURRENT_DATE, CURRENT_TIME,
+                    'EN_PROGRESO', $4, 0, 0, 0,
+                    $5, $6, $7, $8
+                )
+                RETURNING EjecucionID AS "EjecucionID"
+            `, [plantillaId, sedeId, usuarioId, items.length, plantilla.Nombre, plantilla.Version,
+                plantilla.NombreSede || 'Sin sede', plantilla.NombreUsuario || 'Sin usuario']);
 
-        // 4. Crear todos los detalles (un registro por item) en un solo INSERT
-        await client.query(`
-            INSERT INTO EjecucionDetalle (EjecucionID, ItemID, TituloItem, OrdenItem, EsCritico)
-            SELECT $1, ItemID, Titulo, Orden, EsCritico
-            FROM PlantillaItem
-            WHERE PlantillaID = $2 AND Activo = TRUE
-        `, [ejecucionId, plantillaId]);
+            ejecucionId = insertResult.rows[0].EjecucionID;
 
-        await client.query('COMMIT');
+            // 4. Crear todos los detalles (un registro por item) en un solo INSERT
+            await client.query(`
+                INSERT INTO EjecucionDetalle (EjecucionID, ItemID, TituloItem, OrdenItem, EsCritico)
+                SELECT $1, ItemID, Titulo, Orden, EsCritico
+                FROM PlantillaItem
+                WHERE PlantillaID = $2 AND Activo = TRUE
+            `, [ejecucionId, plantillaId]);
+
+            await client.query('COMMIT');
+        }
     } catch (err) {
         await client.query('ROLLBACK');
         throw err;
     } finally {
         client.release();
+    }
+
+    if (yaExistia) {
+        // Se devuelve la de hoy (con sus respuestas) en lugar de duplicar
+        const ejecucion = await buscarEjecucion(plantillaId, sedeId, hoyColombia());
+        ejecucion.categoriaNombre = plantilla.CategoriaNombre;
+        ejecucion.yaExistia = true;
+        return ejecucion;
     }
 
     // 7. Retornar la ejecución con sus items
@@ -212,7 +240,7 @@ async function buscarEjecucion(plantillaId, sedeId, fecha = null) {
     const pool = getPool();
 
     // Si no se pasa fecha, usar hoy
-    const fechaBusqueda = fecha || new Date().toISOString().split('T')[0];
+    const fechaBusqueda = fecha || hoyColombia();
 
     const result = await pool.query(`
         SELECT
