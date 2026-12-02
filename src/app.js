@@ -19,6 +19,11 @@ app.use(cors({
     credentials: true
 }));
 
+// Las entregas/devoluciones de tablets traen fotos y firma en base64:
+// solo esas rutas aceptan cuerpos grandes. Va antes del parser general,
+// que ya no vuelve a parsear un body leído.
+app.use('/api/tablets', express.json({ limit: '12mb' }));
+
 // Parsear JSON en el body de las peticiones
 app.use(express.json());
 
