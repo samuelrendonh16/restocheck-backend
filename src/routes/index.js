@@ -14,6 +14,7 @@ const usuarioRoutes = require('./usuario.routes');
 const rolRoutes = require('./rol.routes');
 const plantillaConfigRoutes = require('./plantilla.routes');
 const reportesRoutes = require('./reportes.routes');
+const tabletRoutes = require('./tablet.routes');
 
 /**
  * GET /api/health
@@ -53,5 +54,6 @@ router.use('/usuarios', usuarioRoutes);
 router.use('/roles', rolRoutes);
 router.use('/plantillas-config', plantillaConfigRoutes);
 router.use('/reportes', reportesRoutes);
+router.use('/tablets', tabletRoutes);
 
 module.exports = router;
