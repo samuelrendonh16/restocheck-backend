@@ -121,7 +121,7 @@ Hash de contraseñas: función en la BD `fn_HashPassword(password TEXT, salt BYT
 - `user.model.js` — login: `findByUsername`, `getPermissionsByRole`, `getSedesByUser`, `verifyPassword`, `registrarIntentoFallido`, `updateLastAccess`, `logActivity`, `getAllUsers`
 - `sede.model.js` — `getSedes`, `crearSede`, `eliminarSede`, `getTiposSede`
 - `rol.model.js` — `getRoles`, `getMatrizPermisos`, `actualizarPermisoRol`, `rolTienePermiso`
-- `usuario.model.js` — `getUsuarios`, `crearUsuario` (password + `RequiereCambioPass=FALSE`), `eliminarUsuario` (+ `generarNombreUsuario`, función interna no exportada)
+- `usuario.model.js` — `getUsuarios`, `crearUsuario` (password + `RequiereCambioPass=FALSE`), `actualizarUsuario` (transacción; password opcional con salt nuevo + desbloqueo), `getUsuarioBasico`, `nombreUsuarioOcupado`, `getRolEmpresa`, `sedeValida`, `eliminarUsuario` (+ `generarNombreUsuario`, función interna no exportada)
 - `panel.model.js` — `getResumenPanel`
 - `plantilla.model.js` — `getCategoriasPorTipo`, `getPlantillasPorCategoria`, `getPlantillasEmpresa`, `crearPlantilla`, `eliminarPlantilla`, `getItemsPlantilla`, `crearItem`, `eliminarItem`, `getTipoPlantilla`
 - `ejecucion.model.js` — `iniciarEjecucion`, `guardarRespuestaItem`, `finalizarEjecucion`, `getEstadoPorCategoria`, `buscarEjecucion`, `getEstadoPlantillas`

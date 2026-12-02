@@ -113,8 +113,141 @@ async function eliminarUsuario(usuarioId) {
     return { success: true };
 }
 
+/**
+ * Actualizar un usuario existente.
+ * Solo toca los campos que vienen en `cambios`:
+ *   { nombreCompleto, nombreUsuario, email, rolId, sedeId, password }
+ * - password: si viene, se genera salt nuevo y se desbloquea la cuenta.
+ * - sedeId: undefined = no tocar; null = sin sede (rol global); número = nueva sede principal.
+ * Todo en una transacción: o se aplica completo o nada.
+ */
+async function actualizarUsuario(usuarioId, cambios, modificadoPor) {
+    const pool = getPool();
+    const client = await pool.connect();
+
+    try {
+        await client.query('BEGIN');
+
+        const sets = [];
+        const valores = [];
+        const agregar = (sql, valor) => {
+            valores.push(valor);
+            sets.push(sql.replace('?', `$${valores.length}`));
+        };
+
+        if (cambios.nombreCompleto !== undefined) agregar('NombreCompleto = ?', cambios.nombreCompleto);
+        if (cambios.nombreUsuario !== undefined) agregar('NombreUsuario = ?', cambios.nombreUsuario);
+        if (cambios.email !== undefined) agregar('Email = ?', cambios.email);
+        if (cambios.rolId !== undefined) agregar('RolID = ?', cambios.rolId);
+
+        if (cambios.password !== undefined) {
+            // Salt nuevo por cada cambio de contraseña; se reutiliza vía subconsulta
+            agregar('PasswordSalt = s.salt, PasswordHash = fn_HashPassword(?, s.salt)', cambios.password);
+            sets.push('IntentosFallidos = 0', 'BloqueadoHasta = NULL');
+        }
+
+        agregar('ModificadoPor = ?', modificadoPor);
+        sets.push('FechaModificacion = NOW()');
+
+        valores.push(usuarioId);
+        const from = cambios.password !== undefined
+            ? 'FROM (SELECT gen_random_bytes(32) AS salt) s'
+            : '';
+
+        const result = await client.query(`
+            UPDATE Usuario
+            SET ${sets.join(', ')}
+            ${from}
+            WHERE UsuarioID = $${valores.length} AND Activo = TRUE
+            RETURNING UsuarioID AS "id", NombreUsuario AS "nombreUsuario"
+        `, valores);
+
+        if (result.rowCount === 0) {
+            await client.query('ROLLBACK');
+            return null;
+        }
+
+        if (cambios.sedeId !== undefined) {
+            // Un usuario tiene como máximo una sede (la principal)
+            await client.query(`DELETE FROM UsuarioSede WHERE UsuarioID = $1`, [usuarioId]);
+            if (cambios.sedeId !== null) {
+                await client.query(`
+                    INSERT INTO UsuarioSede (UsuarioID, SedeID, EsPrincipal)
+                    VALUES ($1, $2, TRUE)
+                `, [usuarioId, cambios.sedeId]);
+            }
+        }
+
+        await client.query('COMMIT');
+        return result.rows[0];
+
+    } catch (error) {
+        await client.query('ROLLBACK');
+        throw error;
+    } finally {
+        client.release();
+    }
+}
+
+/**
+ * Datos mínimos de un usuario activo (para validar una edición)
+ */
+async function getUsuarioBasico(usuarioId) {
+    const pool = getPool();
+    const result = await pool.query(`
+        SELECT u.UsuarioID AS "id", u.EmpresaID AS "empresaId", u.RolID AS "rolId",
+               r.Codigo AS "rolCodigo", r.RequiereSede AS "rolRequiereSede"
+        FROM Usuario u
+        INNER JOIN Rol r ON u.RolID = r.RolID
+        WHERE u.UsuarioID = $1 AND u.Activo = TRUE
+    `, [usuarioId]);
+    return result.rows[0] || null;
+}
+
+/**
+ * ¿Existe otro usuario (activo o no) con ese NombreUsuario?
+ * Incluye inactivos porque la columna es UNIQUE en la BD.
+ */
+async function nombreUsuarioOcupado(nombreUsuario, excluirUsuarioId) {
+    const pool = getPool();
+    const result = await pool.query(`
+        SELECT COUNT(*) AS total FROM Usuario
+        WHERE LOWER(NombreUsuario) = LOWER($1) AND UsuarioID <> $2
+    `, [nombreUsuario, excluirUsuarioId]);
+    return parseInt(result.rows[0].total) > 0;
+}
+
+/**
+ * Datos de un rol de la empresa (para validar el cambio de rol)
+ */
+async function getRolEmpresa(rolId, empresaId) {
+    const pool = getPool();
+    const result = await pool.query(`
+        SELECT RolID AS "id", Codigo AS "codigo", RequiereSede AS "requiereSede"
+        FROM Rol WHERE RolID = $1 AND (EmpresaID = $2 OR EmpresaID IS NULL) AND Activo = TRUE
+    `, [rolId, empresaId]);
+    return result.rows[0] || null;
+}
+
+/**
+ * ¿La sede existe, está activa y es de la empresa?
+ */
+async function sedeValida(sedeId, empresaId) {
+    const pool = getPool();
+    const result = await pool.query(`
+        SELECT COUNT(*) AS total FROM Sede
+        WHERE SedeID = $1 AND EmpresaID = $2 AND Activa = TRUE
+    `, [sedeId, empresaId]);
+    return parseInt(result.rows[0].total) > 0;
+}
+
 module.exports = {
     getUsuarios,
     crearUsuario,
+    actualizarUsuario,
+    getUsuarioBasico,
+    nombreUsuarioOcupado,
+    getRolEmpresa,
+    sedeValida,
     eliminarUsuario
 };
